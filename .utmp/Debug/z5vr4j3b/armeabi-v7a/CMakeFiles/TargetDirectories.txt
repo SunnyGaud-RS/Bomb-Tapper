@@ -1,0 +1,8 @@
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/.utmp/Debug/z5vr4j3b/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

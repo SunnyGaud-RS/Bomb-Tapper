@@ -1,0 +1,12 @@
+# ninja log v5
+3	274	1739180658355464440	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	d2ccde72235cf2a8
+275	436	1739180658507795487	/Users/imac/Projects/Live project/Spranky Drawing/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/5c6z4v3z/obj/armeabi-v7a/libswappywrapper.so	ac88f79388dfebcd
+2	1147	1739180659207002662	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	bbae50aa76c4a3b2
+1	1149	1739180659209021564	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	9a5b3aadd9c19596
+1	1150	1739180659208363299	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	a50953627ad9bf4f
+2	1157	1739180659226317999	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	93014728173e7fe8
+2	1172	1739180659246840927	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	55aaa181eff0edfc
+1	1209	1739180659284911205	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	6b2222b5381253de
+2	1299	1739180659373350512	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	71343e42a0dbb9b5
+1	1343	1739180659416733085	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	5be085a9fa1ce550
+1343	1452	1739180659515143510	/Users/imac/Projects/Live project/Spranky Drawing/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/5c6z4v3z/obj/armeabi-v7a/libgame.so	a6e27b89906d08e2

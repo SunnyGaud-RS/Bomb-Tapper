@@ -1,0 +1,124 @@
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# =========================
+# Unity Asset Meta Rules
+# =========================
+!/[Aa]ssets/**/*.meta
+!/[Pp]ackages/**/*.meta
+!/[Pp]rojectSettings/**/*.meta
+
+# =========================
+# Addressables
+# =========================
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# =========================
+# Visual Studio / Rider
+# =========================
+.vs/
+.idea/
+.vscode/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+*.sln.iml
+
+# =========================
+# Unity Cache
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Android
+# =========================
+.gradle/
+.gradle-cache/
+
+*.apk
+*.aab
+
+# Android Studio
+/local.properties
+/captures
+
+# =========================
+# iOS
+# =========================
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.xcodeproj/project.xcworkspace/
+*.ipa
+
+# Generated Xcode builds
+build/
+
+# =========================
+# Crash Reporting
+# =========================
+sysinfo.txt
+
+# =========================
+# Test Results
+# =========================
+TestResults/
+
+# =========================
+# JetBrains
+# =========================
+.idea/
+
+# =========================
+# Unity Cloud Build
+# =========================
+/build/
+/Build/
+
+# =========================
+# Backup Files
+# =========================
+*.bak
+*.backup
+*.old
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Auto-generated files
+# =========================
+Recordings/
+
+# =========================
+# Visual Studio solution files
+# =========================
+*.sln
+*.slnx
+*.csproj

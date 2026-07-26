@@ -1,0 +1,12 @@
+# ninja log v5
+80	991	7680502102144099	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	530ce7d9030bfaae
+995	1338	7680502106041253	C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/z5vr4j3b/obj/armeabi-v7a/libswappywrapper.so	67e3c1619624609b
+41	4819	7680502140197761	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	25f5d02fab29dc9c
+2	4830	7680502140343054	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	7e5b0577ea60cadd
+71	4841	7680502140559627	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	997ece8af069b200
+61	4872	7680502140844756	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b945c1896e70a732
+23	4992	7680502142052814	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	157c3db9c45885f4
+52	5011	7680502142473476	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ae11df45bfbacb2
+32	5125	7680502143476496	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8bf7c5cd8a140217
+14	5241	7680502144581266	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b3fd49d5bce4c4e5
+5241	5445	7680502147105239	C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/z5vr4j3b/obj/armeabi-v7a/libgame.so	91476e9a4217a40d

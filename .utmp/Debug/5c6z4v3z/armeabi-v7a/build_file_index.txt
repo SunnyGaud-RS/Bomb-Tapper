@@ -1,0 +1,3 @@
+/Users/imac/Projects/Live project/Spranky Drawing/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/Users/imac/Projects/Live project/Spranky Drawing/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/src/main/cpp/FramePacing/CMakeLists.txt
+/Users/imac/Projects/Live project/Spranky Drawing/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

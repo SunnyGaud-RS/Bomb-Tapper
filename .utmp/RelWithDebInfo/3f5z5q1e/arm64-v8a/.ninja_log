@@ -1,0 +1,19 @@
+# ninja log v5
+116	8319	7960752843169594	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	f0018348ce942428
+220	8817	7960752848533016	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	a851273b995a7fec
+6	8354	7960752843220183	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	5e4cc5def6d6be06
+77	8440	7960752844416549	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	284d161160c8147e
+296	8684	7960752847096436	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	42c91474bd164fce
+57	8468	7960752844757105	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	e3b89861f98c3449
+96	9137	7960752851257555	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	f0f927ba1c64d9a1
+39	9981	7960752859899874	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2e6f299b876ef8fc
+9982	10412	7960752864488875	C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3f5z5q1e/obj/arm64-v8a/libgame.so	edc3ee710cc28a98
+180	12157	8009629654837950	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	f0018348ce942428
+241	12446	8009629654807929	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	284d161160c8147e
+299	12468	8009629656984373	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	42c91474bd164fce
+124	12492	8009629657215579	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	5e4cc5def6d6be06
+152	13747	8009629670648911	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	e3b89861f98c3449
+270	15391	8009629687155866	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	f0f927ba1c64d9a1
+64	15525	8009629688331152	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2e6f299b876ef8fc
+211	16145	8009629695012864	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	a851273b995a7fec
+16146	17393	8009629707374959	C:/Users/Asus/Downloads/Sunny/Games/Spranky Drawing BackUp/Spranky Drawing BackUp/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3f5z5q1e/obj/arm64-v8a/libgame.so	edc3ee710cc28a98

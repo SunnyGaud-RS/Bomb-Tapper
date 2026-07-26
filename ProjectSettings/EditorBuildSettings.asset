@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/22 Drawing/Scene/ToonColor.unity
+    guid: 229b619210988f24d823494d1d57aeb9
+  - enabled: 0
+    path: Assets/22 Drawing/Scene/ToonGame.unity
+    guid: 1d32c42d30a32df4685ef211b54df5f3
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
